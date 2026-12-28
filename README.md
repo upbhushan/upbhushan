@@ -1,49 +1,36 @@
 <div align="center">
 
-<img width="100%" alt="Bhushan Uparikar, Software Engineer at IndiaMART" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,100:00C2FF&height=200&section=header&text=Bhushan%20Uparikar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20at%20IndiaMART&descSize=18&descAlignY=58" />
-
-<img alt="Building LLM agents with LangGraph" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&height=45&lines=Building+LLM+agents+with+LangGraph;Python+backends+and+Redis;Full-stack+apps+with+MERN;800%2B+coding+problems+solved" />
-
-<a href="https://www.linkedin.com/in/bhushan-uparikar217"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
-<a href="https://leetcode.com/u/LONE_WOLF_3/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-<a href="https://codeforces.com/profile/Alpha_21"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-<a href="mailto:upbhushan217@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-</div>
-
-## 👋 About me
-
-I'm a Software Engineer at **IndiaMART**, where I work on an LLM-powered WhatsApp assistant that helps buyers find products and sellers. I graduated from IIIT Nagpur in 2026 with a B.Tech in Computer Science (Data Science).
-
-- 🤖 **LLM agents:** tool calling, multi-turn context and image search with LangGraph
-- ⚙️ **Backend systems:** Python services, Redis-backed state, retries and rate limiting
-- 🔍 **Observability:** tracing and debugging LLM behaviour with Langfuse and Kibana
-
-My work code is private, so the repositories here are personal and college projects.
-
-## 🛠️ Tech stack
-
-<div align="center">
-
-<img alt="Python, JavaScript, C++, C, React, Next.js, Node.js, Express, Tailwind CSS, PostgreSQL, MongoDB, Redis, Docker, Git, Postman" src="https://skillicons.dev/icons?i=py,js,cpp,c,react,nextjs,nodejs,express,tailwind,postgres,mongodb,redis,docker,git,postman&perline=8" />
+<img src="./assets/hero.svg" width="100%" alt="Bhushan Uparikar, Software Engineer at IndiaMART. I build LLM agents and Python backends." />
 
 <br /><br />
 
-<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
-<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
-<img alt="LiteLLM" src="https://img.shields.io/badge/LiteLLM-4B5563?style=for-the-badge" />
-<img alt="Langfuse" src="https://img.shields.io/badge/Langfuse-4B5563?style=for-the-badge" />
-<img alt="Kibana" src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white" />
+<a href="https://www.linkedin.com/in/bhushan-uparikar217"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-13211D?style=for-the-badge" /></a>
+<a href="https://leetcode.com/u/LONE_WOLF_3/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-13211D?style=for-the-badge&logo=leetcode&logoColor=FFB454" /></a>
+<a href="https://codeforces.com/profile/Alpha_21"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-13211D?style=for-the-badge&logo=codeforces&logoColor=7AB8FF" /></a>
+<a href="mailto:upbhushan217@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-13211D?style=for-the-badge&logo=gmail&logoColor=2EE59D" /></a>
 
 </div>
 
-## 🚀 Projects
+## What I work on
 
-*Click a project to expand it.*
+I'm a Software Engineer at **IndiaMART**, where I work on an LLM-powered WhatsApp assistant that helps buyers find products and sellers. I graduated from IIIT Nagpur in 2026 with a B.Tech in Computer Science (Data Science).
+
+<img src="./assets/agent-flow.svg" width="100%" alt="A message goes to an LLM agent, which picks product search, image search or memory, then replies in the chat." />
+
+- **LLM agents:** tool calling, multi-turn context and image search with LangGraph
+- **Backend systems:** Python services, Redis-backed state, retries and rate limiting
+- **Observability:** tracing and debugging LLM behaviour with Langfuse and Kibana
+
+My work code is private, so the repositories here are personal and college projects.
+
+## Tech stack
+
+<img src="./assets/stack.svg" width="100%" alt="Python, JavaScript, C++, C, React, Next.js, Node.js, Express, Tailwind CSS, Socket.IO, LangGraph, LangChain, Pydantic, LiteLLM, Langfuse, PostgreSQL, MongoDB, Redis, Docker, Git, Postman, Kibana" />
+
+## Projects
 
 <details open>
-<summary><b>📰 NewzSage</b>: crowdsourced news platform with fact-checking</summary>
+<summary><b>NewzSage</b>: crowdsourced news platform with fact-checking</summary>
 <br />
 
 - Local publishers can submit and share stories
@@ -55,7 +42,7 @@ My work code is private, so the repositories here are personal and college proje
 </details>
 
 <details>
-<summary><b>💬 Real-Time Chat App</b>: instant messaging with online status</summary>
+<summary><b>Real-Time Chat App</b>: instant messaging with online status</summary>
 <br />
 
 - Live messages and online status over Socket.IO
@@ -67,7 +54,7 @@ My work code is private, so the repositories here are personal and college proje
 </details>
 
 <details>
-<summary><b>📈 SEO Traffic Analyzer</b>: dashboard for search traffic</summary>
+<summary><b>SEO Traffic Analyzer</b>: dashboard for search traffic</summary>
 <br />
 
 - Turns Google Search Console CSV exports into a dashboard
@@ -76,12 +63,8 @@ My work code is private, so the repositories here are personal and college proje
 
 </details>
 
-## 🏆 Competitive programming
+## Competitive programming
 
-| Platform | Rank | Max rating |
-|---|---|---|
-| [LeetCode](https://leetcode.com/u/LONE_WOLF_3/) | Knight | **1848** |
-| CodeChef | 3-star, global rank 315 in a contest | **1613** |
-| [Codeforces](https://codeforces.com/profile/Alpha_21) | Pupil | **1322** |
+<img src="./assets/ratings.svg" width="100%" alt="Max ratings: LeetCode 1848 (Knight), CodeChef 1613 (3-star), Codeforces 1322 (Pupil)" />
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,100:00C2FF&height=110&section=footer" />
+800+ problems solved across platforms, and global rank 315 in a CodeChef contest.
